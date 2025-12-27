@@ -1,0 +1,5 @@
+pyautogui
+pytesseract
+opencv-python
+Pillow
+keyboard
